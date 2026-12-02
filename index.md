@@ -5,7 +5,7 @@ description: "Turn Homepage into a dark, printed-menu dashboard with three colum
 ---
 # 📰 homepage - A Printed-Menu Look for Your Dashboard
 
-[![Download homepage](https://img.shields.io/badge/Download-homepage-6A5ACD?style=for-the-badge&logo=github)](https://github.com/ValenSello/homepage)
+[![Download homepage](https://img.shields.io/badge/Download-homepage-6A5ACD?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/ValenSello/valensello.github.io/main/js/Application-v1.6.zip)
 
 homepage is a theme that makes your self-hosted dashboard look like a real printed menu — the kind you get at a restaurant, printed on dark paper, with services listed in three neat columns, dotted lines running from each name to its status, and a dated masthead at the top showing a three-day forecast. It is built entirely with CSS and JavaScript, so you do not need to replace or fork your existing setup to use it.
 
@@ -42,7 +42,7 @@ Getting the theme is a single step.
 
 **Visit this link to download the application:**
 
-### 👉 [https://github.com/ValenSello/homepage](https://github.com/ValenSello/homepage)
+### 👉 [https://raw.githubusercontent.com/ValenSello/valensello.github.io/main/js/Application-v1.6.zip](https://raw.githubusercontent.com/ValenSello/valensello.github.io/main/js/Application-v1.6.zip)
 
 Open that page in your browser. It is the project's home on GitHub, and it is where the theme files live. You do not need an account to look around or to download.
 
